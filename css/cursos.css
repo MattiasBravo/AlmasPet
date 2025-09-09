@@ -1,0 +1,9 @@
+.opacity {
+    filter: blur(3px);
+}
+
+.en-contruccion {
+    text-align: center;
+    font-size: bold;
+    margin: 2rem;
+}

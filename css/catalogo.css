@@ -1,0 +1,26 @@
+:root {
+    /* header */
+--Amarillo-cálido_header: #F6C453;
+/* (texto y logo) */
+--Negro-suave: #0e0e27;
+/* fondo */
+--Blanco-hueso: #FAFAF8;
+
+/* tarjetas */
+--Gris-claro: #EDEDED;
+/* fondo de productos de resina */
+--Marrón-claro:#C7A77A;
+ /* (base de huella de resina */
+--Beige-neutro: #E7DDCE;
+--blanco: #fff;
+/* boton */
+--boton: #C9A46A;
+--boton--oscuro:#a78959 ;
+--parrafos:#6D6D6D;
+--titulos: #2a2d2d ;
+--blue:#0032A0;
+
+
+}
+
+

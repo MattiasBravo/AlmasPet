@@ -1,0 +1,84 @@
+:root {
+    /* header */
+--Amarillo-cálido_header: #F6C453;
+
+/* fondo */
+--Blanco-hueso: #FAFAF8;
+
+/* tarjetas */
+--Gris-claro: #EDEDED;
+/* fondo de productos de resina */
+--Marrón-claro:#C7A77A;
+ /* (base de huella de resina */
+--Beige-neutro: #E7DDCE;
+--blanco: #fff;
+/* boton */
+--boton: #C9A46A;
+--boton--oscuro:#a78959 ;
+--parrafos:#6D6D6D;
+--titulos: #2a2d2d ;
+}
+
+.contenedor--faq { 
+    max-width: 100rem;
+    margin: 0 auto; 
+}
+
+.section-faq {
+    display: flex;
+    align-items: center;
+    margin: 3rem;
+    background-color: var(--Gris-claro);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+
+.pregunta {
+    text-align: start;
+    padding-left: .5rem;
+}
+.faq-icon {
+    width: 8rem;
+    padding-right: .5rem;
+}
+
+.pregunta__titulo {
+    font-size: 2rem;
+    padding-bottom: .8rem;
+}
+.pregunta__parrafo {
+        font-size: 1.6rem;
+        line-height: 1.2;
+    }
+.faq__titulo {
+    margin: 4rem 0 2rem 0;
+    text-align: center;
+    font-size: 3rem;
+    
+}
+
+
+@media (min-width: 768px) {
+    .contenedor--faq{ 
+        padding: 5rem;
+    }
+    .pregunta__titulo {
+        font-size: 3rem;
+    }
+    .pregunta__parrafo {
+        font-size: 1.8rem;
+    }
+    .faq-icon {
+    width: 8rem;
+    padding-right: 1rem;
+    
+    }
+    .faq__titulo {
+        font-size: 4rem;
+        margin: 3rem 0 4rem 0;
+    }
+
+}
+
+
